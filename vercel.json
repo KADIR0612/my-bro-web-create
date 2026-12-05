@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/electrician-in-bopal", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-chandkheda", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-isanpur", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-jamalpur", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-juhapura", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-naroda", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-navrangpura", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-nikol", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-paldi", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-satellite", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-sg-highway", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-shahpur", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-vastral", "destination": "/services", "statusCode": 301 },
+    { "source": "/electrician-in-vejalpur", "destination": "/services", "statusCode": 301 }
+  ]
+}

@@ -1,17 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AreaDetail } from "@/components/site/AreaDetail";
-import { areaPages } from "@/data/areas-data";
+import { getAreaPage } from "@/data/areas-data";
 
-const area = areaPages.find((a) => a.slug === "/electrician-in-chandkheda")!;
+const area = getAreaPage("/electrician-in-rakhial");
 
-export const Route = createFileRoute("/electrician-in-chandkheda")({
+export const Route = createFileRoute("/electrician-in-rakhial")({
   head: () => ({
     meta: [
       { title: area.metaTitle },
       { name: "description", content: area.metaDescription },
       { property: "og:title", content: area.metaTitle },
       { property: "og:description", content: area.metaDescription },
+      { property: "og:type", content: "website" },
       { property: "og:url", content: `https://zuberelectrician06.vercel.app${area.slug}` },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: `https://zuberelectrician06.vercel.app${area.slug}` }],
   }),

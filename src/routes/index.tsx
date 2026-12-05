@@ -17,35 +17,9 @@ import heroImage from "@/assets/hero-electrician.jpg";
 import { areaPages } from "@/data/areas-data";
 import { CallBar } from "@/components/site/CallBar";
 import { PHONE_DISPLAY, TEL_LINK, WHATSAPP_LINK } from "@/components/site/contact-info";
+import { homePageSchemaScript } from "@/lib/structured-data";
 
 const SITE_URL = "https://zuberelectrician06.vercel.app";
-
-const electricianSchema = {
-  "@context": "https://schema.org",
-  "@type": "Electrician",
-  name: "Zuber Shaikh Electrician",
-  url: SITE_URL,
-  telephone: "+918488897375",
-  email: "zubermiyan29@gmail.com",
-  founder: { "@type": "Person", name: "Zuber Shaikh" },
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Ahmedabad",
-    addressRegion: "Gujarat",
-    addressCountry: "IN",
-  },
-  areaServed: [
-    { "@type": "City", name: "Ahmedabad" },
-    ...areaPages.map((a) => ({ "@type": "Place", name: `${a.area}, Ahmedabad` })),
-  ],
-  openingHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-    opens: "08:00",
-    closes: "21:00",
-  },
-  priceRange: "₹₹",
-};
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -67,21 +41,7 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: `${SITE_URL}/` }],
-    scripts: [
-      { type: "application/ld+json", children: JSON.stringify(electricianSchema) },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faqs.map((faq) => ({
-            "@type": "Question",
-            name: faq.question,
-            acceptedAnswer: { "@type": "Answer", text: faq.answer },
-          })),
-        }),
-      },
-    ],
+    scripts: [homePageSchemaScript(faqs)],
   }),
   component: Index,
 });

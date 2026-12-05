@@ -5,9 +5,9 @@ import { CtaBlock } from "@/components/site/CtaBlock";
 import { PageHero } from "@/components/site/PageHero";
 import { areaPages } from "@/data/areas-data";
 
-const TITLE = "Electrician Near Me in Ahmedabad Areas | Zuber Shaikh";
+const TITLE = "Electrician Service Areas Near Gomtipur | Zuber Shaikh";
 const DESC =
-  "Electrician service areas in Ahmedabad — Satellite, Bopal, Maninagar, Gomtipur, Juhapura, Shahpur, Naroda aur aur bhi. Call or WhatsApp 84888 97375.";
+  "Electrician service in Gomtipur, Saraspur, Bapunagar, Rakhial, Maninagar and Amraiwadi. Call or WhatsApp Zuber Shaikh at 84888 97375.";
 
 export const Route = createFileRoute("/areas")({
   head: () => ({
@@ -16,7 +16,9 @@ export const Route = createFileRoute("/areas")({
       { name: "description", content: DESC },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
+      { property: "og:type", content: "website" },
       { property: "og:url", content: "https://zuberelectrician06.vercel.app/areas" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: "https://zuberelectrician06.vercel.app/areas" }],
   }),
@@ -29,7 +31,7 @@ function AreasPage() {
       <PageHero
         eyebrow="Service Areas"
         title="Ahmedabad Ke Areas"
-        intro="In areas mein Zuber Shaikh regular service dete hain. Aapka area list mein nahi hai? Phir bhi call kijiye."
+        intro="Zuber Shaikh Gomtipur ke aas-paas lagbhag 3 km ke daayre mein in chhe areas mein ghar, shop aur flat ke electrical kaam ke liye available hain."
       />
 
       <section className="mx-auto max-w-6xl px-4 py-14 pb-28 md:py-16 md:pb-16">

@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   Building2,
   Fan,
@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { CallBar } from "@/components/site/CallBar";
 import { PHONE_DISPLAY, TEL_LINK, WHATSAPP_LINK } from "@/components/site/contact-info";
+import { areaPages } from "@/data/areas-data";
 
 export const Route = createFileRoute("/services")({
   head: () => ({
@@ -115,6 +116,23 @@ function ServicesPage() {
             </div>
           ))}
         </div>
+
+        <section className="mt-14 border-t border-border pt-10">
+          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-primary">
+            Service Areas
+          </p>
+          <h2 className="mt-2 text-3xl">Gomtipur ke aas-paas service</h2>
+          <p className="mt-3 max-w-2xl text-muted-foreground">
+            Ghar, shop aur flat ke electrical kaam ke liye in nearby areas mein call ya WhatsApp karein.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm">
+            {areaPages.map((area) => (
+              <Link key={area.slug} to={area.slug} className="font-semibold text-primary hover:underline">
+                Electrician in {area.area}
+              </Link>
+            ))}
+          </div>
+        </section>
 
         <div className="mt-12 flex flex-col items-center gap-4 rounded-lg border border-primary/30 bg-surface p-8 text-center">
           <Zap className="size-10 text-primary" />

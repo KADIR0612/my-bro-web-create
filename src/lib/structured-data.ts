@@ -1,4 +1,4 @@
-import type { AreaPage } from "@/data/areas-data";
+import { areaPages, type AreaPage } from "@/data/areas-data";
 import type { BlogPost } from "@/data/blog-data";
 import type { ServicePage } from "@/data/services-data";
 
@@ -57,12 +57,29 @@ export function homePageSchemaScript(
       "@id": BUSINESS_ID,
       name: "Zuber Shaikh Electrician",
       url: SITE_URL,
-      telephone: "+918488897375",
+      telephone: "+91 84888 97375",
       email: "zubermiyan29@gmail.com",
       logo: LOGO_URL,
       description:
         "ITI-qualified electrician with 7 years of experience serving homes, shops, and commercial locations in Ahmedabad, Gujarat, India.",
-      areaServed: { "@type": "City", name: "Ahmedabad" },
+      founder: { "@type": "Person", name: "Zuber Shaikh" },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Ahmedabad",
+        addressRegion: "Gujarat",
+        addressCountry: "IN",
+      },
+      areaServed: areaPages.map((area) => ({
+        "@type": "Place",
+        name: `${area.area}, Ahmedabad`,
+      })),
+      openingHoursSpecification: {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        opens: "08:00",
+        closes: "21:00",
+      },
+      priceRange: "₹₹",
     },
     {
       "@type": "WebSite",

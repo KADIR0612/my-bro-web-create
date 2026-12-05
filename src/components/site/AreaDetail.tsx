@@ -45,8 +45,8 @@ export function AreaDetail({ area }: { area: AreaPage }) {
               ))}
             </ul>
             <p className="mt-4 text-sm text-muted-foreground">
-              Aapka area list mein nahi hai? Phir bhi call kijiye — aas-paas ke area mein bhi
-              service milti hai.
+              Gomtipur aur aas-paas ke ilaake mein service. Exact location aur visit availability
+              call ya WhatsApp par confirm karein.
             </p>
           </div>
         </div>
@@ -64,7 +64,7 @@ export function AreaDetail({ area }: { area: AreaPage }) {
 
         {area.faqs?.length ? (
           <section className="mx-auto mt-14 max-w-4xl">
-            <h2 className="text-2xl">SG Highway Electrician FAQs</h2>
+            <h2 className="text-2xl">{area.area}, Ahmedabad Electrician FAQs</h2>
             <div className="mt-6 divide-y divide-border border-y border-border">
               {area.faqs.map((faq) => (
                 <details key={faq.question} className="group py-5">
