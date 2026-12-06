@@ -14,7 +14,6 @@ import {
   Star,
 } from "lucide-react";
 import heroImage from "@/assets/hero-electrician.jpg";
-import { areaPages } from "@/data/areas-data";
 import { CallBar } from "@/components/site/CallBar";
 import { PHONE_DISPLAY, TEL_LINK, WHATSAPP_LINK } from "@/components/site/contact-info";
 import { homePageSchemaScript } from "@/lib/structured-data";
